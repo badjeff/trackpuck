@@ -5,7 +5,7 @@
 <img src="./imgs/w1.png" width="66%">
 
 ### Design Principles
-- 6DoF tracking output as HID Joystick
+- 6DoF tracking output as HID Keyboard / Joystick / Multi-axis Controller
 - Integrated magnetometers [mlx90393-pcb](https://github.com/badjeff/mlx90393-pcb)
 - Do **NOT** spoof to be one specific peripheral and complies with the software terms and conditions of other vendors
 - Powered by [ZMK](https://github.com/zmkfirmware/zmk) => OSS, on-devie profiling, say no to vendor lock eco-system
@@ -78,6 +78,8 @@ The ZMK firmware config repository can be find at [HERE](https://github.com/badj
 The peripheral will present itself as a mixture of keyboard and joystick with ZMK module [zmk-hid-joystick](https://github.com/badjeff/zmk-hid-joystick). The sensors are handled by ZMK module [zmk-mlx90393-driver](https://github.com/badjeff/zmk-mlx90393-driver). 3D space convertion is handled in an embedded input-processor [zmk,input-processor-trixer](https://github.com/badjeff/trackpuck-zmk-config/blob/main/boards/shields/trackpuck/input_processor_trixer.c) in firmware config repo.
 
 ### Related Projects
+
+- [SolidCraft](https://github.com/tangency-labs/solidcraft) is an open-source parametric 3D CAD application built in pure Rust. Support out-of-the-box with default Trackpuck [zmk-config](https://github.com/badjeff/trackpuck-zmk-config).
 
 - [TrackpuckTools-Fusion360](https://github.com/badjeff/TrackpuckTools-Fusion360) is a Fusion 360 add-in that connects HID-based 6DoF input peripheral devices as navigation input for Fusion 360, providing fluid control over camera orbit, pan, zoom, and rotation.
 
