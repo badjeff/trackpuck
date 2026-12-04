@@ -44,6 +44,11 @@ https://github.com/user-attachments/assets/83aaf9c9-1d84-4c99-927c-6f882763e450
 *Video 2: Navigating in Blender 4.5 with TrackpuckTools Extension Scripts
 
 
+https://github.com/user-attachments/assets/277cf799-892a-41d1-80a8-a5a0507a96c3
+
+*Video 3: Navigating in SolidCraft with built-in 3D Mouse Input.
+
+
 ### BOM
 |Unit|Item|
 |-|-|
